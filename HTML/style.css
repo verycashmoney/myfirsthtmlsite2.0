@@ -1,0 +1,119 @@
+body {
+    background-image: url("images/purplebg1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 20px;
+}
+
+header {
+    background-color: rgba(43, 14, 70, 0.8);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+a {
+    display: inline-block;
+    background-color: rgba(203, 169, 239, 0.8);
+    border-radius: 20px;
+    font-size: 20px;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: black;
+    margin: 5px;
+}
+
+h1 {
+    color: rgb(203, 169, 239);
+    border: 2px solid rgb(232, 220, 245);
+    border-radius: 20px;
+    padding: 30px;
+    font-size: 50px;
+}
+
+h2 {
+    background-image: url("images/PRPGRADBOX.jpg");
+    background-size: cover;
+    color: rgb(229, 202, 255);
+    padding: 20px;
+    border-radius: 20px;
+    font-size: 40px;
+}
+
+h3 {
+    background-color: rgba(198, 147, 235, 0.8);
+    color: rgb(64, 42, 85);
+    padding: 15px;
+    border-radius: 15px;
+    font-size: 30px;
+    width: 40%;
+}
+
+
+p {
+    background-color: rgba(198, 147, 235, 0.7);
+    padding: 20px;
+    border-radius: 15px;
+    color: rgb(241, 246, 213);
+    font-size: 20px;
+}
+
+ol {
+    background: rgb(210, 157, 251);
+    opacity: 90%;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+ol li {
+    background: rgb(198, 144, 231);
+    color: rgb(95, 47, 119);
+    font-size: 20px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+section {
+    width: 68%;
+    float: left;
+    clear: both;
+}
+
+aside {
+    float: right;
+    width: 28%;
+    background-color: rgb(96, 67, 113);
+    padding: 30px;
+    border-radius: 50px;
+    opacity: 70%;
+    color: aliceblue;
+    font-size: 20px;
+
+}
+
+
+img {
+    float: right;
+    width: 30%;
+    height: auto;
+    border-radius: 20px;
+    position: relative;
+    left: 500px;
+    clear: both;
+}
+
+
+table {
+    background-color: rgb(209, 160, 255);
+    padding: 10px;
+    color: rgb(84, 54, 112);
+}
+
+footer {
+    opacity: 90%;
+    clear: both;
+}
